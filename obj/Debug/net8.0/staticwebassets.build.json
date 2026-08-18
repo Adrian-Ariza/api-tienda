@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Ks67y2mAY/MS/K/vtgHMO/0s6Z4cFRJPFwO2A7zGIGE=",
+  "Source": "API_TIENDA",
+  "BasePath": "_content/API_TIENDA",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
