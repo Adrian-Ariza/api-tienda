@@ -107,5 +107,5 @@ Este proyecto requiere una cadena de conexión a SQL Server. Edita `appsettings.
 
 Desarrollado por Adrian-Ariza como parte de mi formación en Ingeniería de Sistemas.
 
-- LinkedIn: https://www.linkedin.com/in/adrian-ariza-tapia-41a4603b7/
+- LinkedIn: https://www.linkedin.com/in/adrian-ariza-tapia/
 - GitHub: [@Adrian-Ariza](https://github.com/Adrian-Ariza)
